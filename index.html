@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Brasileira Ananindeua | Móveis Planejados de Alto Padrão</title>
+  <meta name="description" content="Casa Brasileira Ananindeua: móveis planejados de alto padrão, 5 anos de garantia de fábrica, projetos sob medida em MDF nobre e montagem própria no Pará.">
+  <meta property="og:title" content="Casa Brasileira Ananindeua | Móveis Planejados de Alto Padrão">
+  <meta property="og:description" content="Transforme cada ambiente com móveis planejados sob medida, ergonomia e sofisticação em Ananindeua/PA.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgNTAwIDUwMCI+PHJlY3Qgd2lkdGg9IjUwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiM0YjJmMjYiLz48cmVjdCB4PSIxMTYiIHk9IjEwMSIgd2lkdGg9IjI2OCIgaGVpZ2h0PSIyMzkiIHJ4PSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZkMzVhIiBzdHJva2Utd2lkdGg9IjEwIi8+PHRleHQgeD0iMjUwIiB5PSIyMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmQzNWEiIGZvbnQtZmFtaWx5PSJJbXBhY3QsQXJpYWwgTmFycm93LHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDciIHRleHRMZW5ndGg9IjIwNSIgbGVuZ3RoQWRqdXN0PSJzcGFjaW5nQW5kR2x5cGhzIj5DQVNBPC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZkMzVhIiBmb250LWZhbWlseT0iSW1wYWN0LEFyaWFsIE5hcnJvdyxzYW5zLXNlcmlmIiBmb250LXNpemU9IjQwIiB0ZXh0TGVuZ3RoPSIyMTgiIGxlbmd0aEFkanVzdD0ic3BhY2luZ0FuZEdseXBocyI+QlJBU0lMRUlSQTwvdGV4dD48dGV4dCB4PSIyNTAiIHk9IjQxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZDM1YSIgZm9udC1mYW1pbHk9IkltcGFjdCxBcmlhbCBOYXJyb3csc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgdGV4dExlbmd0aD0iMTc0IiBsZW5ndGhBZGp1c3Q9InNwYWNpbmdBbmRHbHlwaHMiPkFOQU5JTkRFVUE8L3RleHQ+PC9zdmc+">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- GSAP + ScrollTrigger (responsáveis pelo pin da tela e scrub sincronizado ao scroll) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              gold: '#C5A059',
+              darkGold: '#A37F3E',
+              wood: '#2C221E',
+              cream: '#F9F6F0',
+              charcoal: '#1A1A1A',
+              softGrey: '#F3F4F6'
+            }
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            poppins: ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+    body { overflow-x: clip; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #1A1A1A; }
+    ::-webkit-scrollbar-thumb { background: #C5A059; border-radius: 4px; }
+
+    /* ======================================================================= */
+    /* SEÇÃO HERO INTERATIVA: SCROLL-SCRUBBING ESTILO APPLE                    */
+    /* ======================================================================= */
+    .drone-hero {
+      position: relative;
+      /* Ocupa 100vw x 100vh sem causar barra de rolagem horizontal no Windows */
+      width: 100%;
+      max-width: 100vw;
+      height: 100vh;
+      height: 100dvh; /* Adapta automaticamente à barra de endereço no Safari/mobile */
+      min-height: 540px;
+      background-color: #0d1420;
+      overflow: hidden;
+      font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Vídeo MP4 e Canvas ocupam exatamente toda a viewport com corte proporcional */
+    .drone-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      transform: translateZ(0); /* Aceleração por GPU */
+    }
+
+    #droneCanvas {
+      display: none; /* Exibido automaticamente quando CONFIG.mode === 'frames' */
+    }
+
+    /* Gradientes sutis para garantir leitura perfeita dos textos sobre o vídeo */
+    .drone-shade-top {
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 26%;
+      background: linear-gradient(180deg, rgba(10, 14, 22, 0.45) 0%, rgba(10, 14, 22, 0) 100%);
+      pointer-events: none;
+      z-index: 2;
+    }
+    .drone-shade-bottom {
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 50%;
+      background: linear-gradient(0deg, rgba(10, 14, 22, 0.72) 0%, rgba(10, 14, 22, 0) 100%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Barra fina no topo (abaixo da navbar) indicando progresso do tour */
+    .drone-progress-track {
+      position: absolute;
+      top: 80px; /* Altura da navbar fixa (h-20) */
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.12);
+      z-index: 6;
+      pointer-events: none;
+    }
+    .drone-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #C5A059, #f3d692);
+      will-change: width;
+    }
+
+    /* Conteúdo editorial inferior esquerdo */
+    .drone-overlay {
+      position: absolute;
+      left: 4.5vw;
+      bottom: clamp(28px, 6vh, 60px);
+      z-index: 5;
+      max-width: min(680px, 88vw);
+      color: #ffffff;
+    }
+
+    .drone-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: #f3d692;
+      transition: opacity 0.35s ease;
+    }
+    .drone-kicker-line {
+      width: 28px;
+      height: 1px;
+      background: rgba(243, 214, 146, 0.8);
+    }
+
+    .drone-title {
+      margin-top: 12px;
+      font-size: clamp(32px, 4.8vw, 72px);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      text-shadow: 0 4px 28px rgba(0, 0, 0, 0.35);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .drone-subtitle {
+      margin-top: 12px;
+      font-size: clamp(14px, 1.3vw, 17px);
+      color: rgba(255, 255, 255, 0.86);
+      max-width: 520px;
+      line-height: 1.5;
+      transition: opacity 0.35s ease;
+    }
+
+    /* Indicador de rolagem (desaparece assim que o usuário começa a rolar) */
+    .drone-scroll-hint {
+      position: absolute;
+      left: 50%;
+      bottom: clamp(22px, 4.2vh, 42px);
+      transform: translateX(-50%);
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255, 255, 255, 0.9);
+      pointer-events: none;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    .drone-scroll-hint.is-hidden {
+      opacity: 0;
+      transform: translate(-50%, 8px);
+    }
+    .drone-mouse {
+      width: 22px;
+      height: 34px;
+      border-radius: 9999px;
+      border: 1.5px solid rgba(255, 255, 255, 0.78);
+      position: relative;
+    }
+    .drone-mouse-dot {
+      position: absolute;
+      left: 50%;
+      top: 6px;
+      width: 3px;
+      height: 6px;
+      border-radius: 9999px;
+      background: #ffffff;
+      transform: translateX(-50%);
+      animation: droneMouseDrop 1.6s infinite ease-in-out;
+    }
+    @keyframes droneMouseDrop {
+      0% { transform: translate(-50%, 0); opacity: 1; }
+      75% { transform: translate(-50%, 12px); opacity: 0; }
+      100% { transform: translate(-50%, 0); opacity: 0; }
+    }
+    .drone-hint-text {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      text-shadow: 0 1px 10px rgba(0, 0, 0, 0.5);
+      white-space: nowrap;
+    }
+
+    /* Badge discreto de percentual no canto inferior direito */
+    .drone-percent-badge {
+      position: absolute;
+      right: 4.5vw;
+      bottom: clamp(28px, 6vh, 60px);
+      z-index: 5;
+      background: rgba(18, 20, 24, 0.65);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      font-variant-numeric: tabular-nums;
+      pointer-events: none;
+    }
+
+    @media (max-width: 900px) {
+      .drone-scroll-hint { display: none; }
+    }
+    @media (max-width: 640px) {
+      .drone-overlay {
+        left: 20px;
+        right: 20px;
+        bottom: 24px;
+        max-width: none;
+      }
+      .drone-percent-badge {
+        top: 96px;
+        bottom: auto;
+        right: 16px;
+        padding: 6px 12px;
+        font-size: 11px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .drone-mouse-dot { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased selection:bg-[#C5A059] selection:text-white">
+
+  <!-- ========================================================================= -->
+  <!-- NAVBAR / MENU SUPERIOR COM O LOGOTIPO OFICIAL                             -->
+  <!-- ========================================================================= -->
+  <header class="fixed top-0 left-0 right-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-gray-100 transition-all duration-300 shadow-sm" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logotipo Oficial -->
+        <a href="#" class="flex items-center gap-3.5 group">
+          <img 
+            src="https://pps.whatsapp.net/v/t61.24694-24/785279711_1622144032944541_921077418259081982_n.jpg?ccb=11-4&amp;oh=01_Q5Aa5wEOlhv-97SvDoq7BHqHKdJ-CyRhxO25i9aALUHgpKv6OQ&amp;oe=6AE51B28&amp;_nc_sid=5e03e0&amp;_nc_cat=101" 
+            onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgNTAwIDUwMCI+PHJlY3Qgd2lkdGg9IjUwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiM0YjJmMjYiLz48cmVjdCB4PSIxMTYiIHk9IjEwMSIgd2lkdGg9IjI2OCIgaGVpZ2h0PSIyMzkiIHJ4PSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZkMzVhIiBzdHJva2Utd2lkdGg9IjEwIi8+PHRleHQgeD0iMjUwIiB5PSIyMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmQzNWEiIGZvbnQtZmFtaWx5PSJJbXBhY3QsQXJpYWwgTmFycm93LHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDciIHRleHRMZW5ndGg9IjIwNSIgbGVuZ3RoQWRqdXN0PSJzcGFjaW5nQW5kR2x5cGhzIj5DQVNBPC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZkMzVhIiBmb250LWZhbWlseT0iSW1wYWN0LEFyaWFsIE5hcnJvdyxzYW5zLXNlcmlmIiBmb250LXNpemU9IjQwIiB0ZXh0TGVuZ3RoPSIyMTgiIGxlbmd0aEFkanVzdD0ic3BhY2luZ0FuZEdseXBocyI+QlJBU0lMRUlSQTwvdGV4dD48dGV4dCB4PSIyNTAiIHk9IjQxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZDM1YSIgZm9udC1mYW1pbHk9IkltcGFjdCxBcmlhbCBOYXJyb3csc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgdGV4dExlbmd0aD0iMTc0IiBsZW5ndGhBZGp1c3Q9InNwYWNpbmdBbmRHbHlwaHMiPkFOQU5JTkRFVUE8L3RleHQ+PC9zdmc+';"
+            alt="Casa Brasileira Ananindeua" 
+            class="w-12 h-12 rounded-xl object-cover ring-2 ring-[#C5A059]/40 shadow-md group-hover:scale-105 transition-transform duration-300"
+          >
+          <div class="flex flex-col">
+            <span class="text-xl font-bold tracking-tight text-[#2C221E] font-serif uppercase">Casa Brasileira</span>
+            <span class="text-[11px] tracking-widest text-[#C5A059] uppercase font-semibold">Ananindeua • Móveis Planejados</span>
+          </div>
+        </a>
+
+        <!-- Links Desktop -->
+        <nav class="hidden md:flex items-center space-x-7 font-medium text-sm text-gray-600">
+          <a href="#sobre" class="hover:text-[#C5A059] transition-colors py-1">Sobre Nós</a>
+          <a href="#ambientes" class="hover:text-[#C5A059] transition-colors py-1">Ambientes</a>
+          <a href="#diferenciais" class="hover:text-[#C5A059] transition-colors py-1">Diferenciais</a>
+          <a href="#simulador" class="hover:text-[#C5A059] transition-colors py-1">Simulador</a>
+          <a href="#contato" class="hover:text-[#C5A059] transition-colors py-1">Contato</a>
+        </nav>
+
+        <!-- Botão CTA -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="https://api.whatsapp.com/send/?phone=559182850000&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+consultoria+de+projeto.&type=phone_number&app_absent=0" 
+             target="_blank" 
+             rel="noopener noreferrer"
+             class="bg-[#C5A059] hover:bg-[#A37F3E] text-white font-semibold px-5 py-2.5 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center gap-2 transform hover:-translate-y-0.5 text-sm">
+            <i class="fab fa-whatsapp text-lg"></i>
+            <span>Falar no WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Botão Menu Mobile -->
+        <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-[#C5A059] focus:outline-none p-2" aria-label="Abrir Menu" aria-expanded="false">
+          <i class="fas fa-bars text-2xl" id="menu-icon" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Gaveta Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-4 pt-3 pb-6 space-y-3">
+      <div class="flex items-center gap-3 pb-3 border-b border-gray-100">
+        <img 
+          src="https://pps.whatsapp.net/v/t61.24694-24/785279711_1622144032944541_921077418259081982_n.jpg?ccb=11-4&amp;oh=01_Q5Aa5wEOlhv-97SvDoq7BHqHKdJ-CyRhxO25i9aALUHgpKv6OQ&amp;oe=6AE51B28&amp;_nc_sid=5e03e0&amp;_nc_cat=101" 
+          onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgNTAwIDUwMCI+PHJlY3Qgd2lkdGg9IjUwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiM0YjJmMjYiLz48cmVjdCB4PSIxMTYiIHk9IjEwMSIgd2lkdGg9IjI2OCIgaGVpZ2h0PSIyMzkiIHJ4PSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZkMzVhIiBzdHJva2Utd2lkdGg9IjEwIi8+PHRleHQgeD0iMjUwIiB5PSIyMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmQzNWEiIGZvbnQtZmFtaWx5PSJJbXBhY3QsQXJpYWwgTmFycm93LHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDciIHRleHRMZW5ndGg9IjIwNSIgbGVuZ3RoQWRqdXN0PSJzcGFjaW5nQW5kR2x5cGhzIj5DQVNBPC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZkMzVhIiBmb250LWZhbWlseT0iSW1wYWN0LEFyaWFsIE5hcnJvdyxzYW5zLXNlcmlmIiBmb250LXNpemU9IjQwIiB0ZXh0TGVuZ3RoPSIyMTgiIGxlbmd0aEFkanVzdD0ic3BhY2luZ0FuZEdseXBocyI+QlJBU0lMRUlSQTwvdGV4dD48dGV4dCB4PSIyNTAiIHk9IjQxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZDM1YSIgZm9udC1mYW1pbHk9IkltcGFjdCxBcmlhbCBOYXJyb3csc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgdGV4dExlbmd0aD0iMTc0IiBsZW5ndGhBZGp1c3Q9InNwYWNpbmdBbmRHbHlwaHMiPkFOQU5JTkRFVUE8L3RleHQ+PC9zdmc+';"
+          alt="Casa Brasileira Ananindeua" 
+          class="w-10 h-10 rounded-lg object-cover ring-1 ring-[#C5A059]/40"
+        >
+        <div>
+          <p class="font-bold text-[#2C221E] text-sm font-serif uppercase">Casa Brasileira Ananindeua</p>
+          <p class="text-[10px] text-[#C5A059] uppercase tracking-wider font-semibold">Móveis Planejados</p>
+        </div>
+      </div>
+      <a href="#sobre" class="mobile-link block py-2 text-gray-700 font-medium hover:text-[#C5A059]">Sobre Nós</a>
+      <a href="#ambientes" class="mobile-link block py-2 text-gray-700 font-medium hover:text-[#C5A059]">Ambientes</a>
+      <a href="#diferenciais" class="mobile-link block py-2 text-gray-700 font-medium hover:text-[#C5A059]">Diferenciais</a>
+      <a href="#simulador" class="mobile-link block py-2 text-gray-700 font-medium hover:text-[#C5A059]">Simulador</a>
+      <a href="#contato" class="mobile-link block py-2 text-gray-700 font-medium hover:text-[#C5A059]">Contato</a>
+      <a href="https://api.whatsapp.com/send/?phone=559182850000&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+consultoria+de+projeto.&type=phone_number&app_absent=0" 
+         target="_blank" 
+         rel="noopener noreferrer"
+         class="block w-full text-center bg-[#C5A059] text-white font-semibold py-3 rounded-lg shadow mt-2">
+        <i class="fab fa-whatsapp text-lg mr-2"></i> Falar com a Empresa
+      </a>
+    </div>
+  </header>
+
+  <main>
+  <!-- ========================================================================= -->
+  <!-- HERO SECTION: SCROLL-SCRUBBING DE DRONE COM GSAP + SCROLLTRIGGER          -->
+  <!-- Fica fixa (pinned) em 100vw x 100vh e só libera o site após 100% do vídeo -->
+  <!-- ========================================================================= -->
+  <section id="hero-drone" class="drone-hero" aria-label="Aproximação aérea Casa Brasileira Ananindeua">
+    <!-- Modo MP4: muted + playsinline + preload="auto" são obrigatórios no Safari/iOS -->
+    <video
+      id="droneVideo"
+      class="drone-media"
+      muted
+      playsinline
+      preload="auto"
+      disablepictureinpicture
+      aria-hidden="true">
+    </video>
+
+    <!-- Modo Canvas (Sequência de Imagens): ativado automaticamente se DRONE_SCROLL_CONFIG.mode === 'frames' -->
+    <canvas id="droneCanvas" class="drone-media" aria-hidden="true"></canvas>
+
+    <!-- Gradientes para contraste -->
+    <div class="drone-shade-top"></div>
+    <div class="drone-shade-bottom"></div>
+
+    <!-- Barra de progresso da animação no topo -->
+    <div class="drone-progress-track" aria-hidden="true">
+      <div id="droneProgressBar" class="drone-progress-bar"></div>
+    </div>
+
+    <!-- Texto e Botões sobre o vídeo (atualizados dinamicamente conforme o scroll) -->
+    <div class="drone-overlay">
+      <div class="drone-kicker">
+        <span class="drone-kicker-line"></span>
+        <span id="droneKickerText">01 · Aproximação Aérea</span>
+      </div>
+
+      <h1 id="droneTitle" class="drone-title font-serif">
+        Móveis Planejados de Alto Padrão
+      </h1>
+
+      <p id="droneSubtitle" class="drone-subtitle">
+        Role a página para aproximar-se da residência e descobrir cada detalhe em design sob medida.
+      </p>
+
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <a href="https://api.whatsapp.com/send/?phone=559182850000&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+consultoria+de+projeto.&type=phone_number&app_absent=0"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="bg-[#C5A059] hover:bg-[#A37F3E] text-white font-semibold px-5 py-3 rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 inline-flex items-center gap-2 text-xs sm:text-sm group">
+          <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
+          <span>Solicitar Orçamento</span>
+          <i class="fas fa-arrow-right text-[11px] group-hover:translate-x-1 transition-transform" aria-hidden="true"></i>
+        </a>
+
+        <a href="#sobre"
+           class="bg-white/15 hover:bg-white/25 backdrop-blur-md text-white border border-white/30 font-semibold px-5 py-3 rounded-xl transition-all duration-300 inline-flex items-center gap-2 text-xs sm:text-sm">
+          <span>Pular para o Site</span>
+          <i class="fas fa-chevron-down text-[11px] text-[#C5A059]" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Indicador de Scroll (desaparece ao iniciar a rolagem) -->
+    <div id="droneScrollHint" class="drone-scroll-hint" aria-hidden="true">
+      <div class="drone-mouse"><span class="drone-mouse-dot"></span></div>
+      <span class="drone-hint-text">Role para explorar</span>
+    </div>
+
+    <!-- Indicador numérico de progresso do percurso -->
+    <div id="dronePercentBadge" class="drone-percent-badge" aria-hidden="true">
+      TOUR 0%
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- QUEM SOMOS / SOBRE (Só rola para a tela após a conclusão do vídeo)        -->
+  <!-- ========================================================================= -->
+  <section id="sobre" class="py-20 bg-[#F9F6F0]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="relative">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80" alt="Showroom Casa Brasileira" class="w-full h-[500px] object-cover">
+          </div>
+          <div class="absolute -bottom-6 -right-6 bg-[#2C221E] text-white p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs">
+            <i class="fas fa-quote-left text-[#C5A059] text-2xl mb-2"></i>
+            <p class="text-sm font-light italic">"Criando espaços únicos e cheios de personalidade para a sua vida."</p>
+          </div>
+        </div>
+
+        <div class="space-y-6">
+          <div class="inline-block text-[#C5A059] font-semibold text-sm tracking-wider uppercase">
+            A Casa Brasileira em Ananindeua
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-serif font-bold text-[#2C221E]">
+            Tradição, Qualidade e Paixão pelo Design
+          </h2>
+          <p class="text-gray-600 leading-relaxed">
+            A <strong>Casa Brasileira Ananindeua</strong> traz para o Pará o melhor em conceitos de móveis planejados, unindo tecnologia industrial de ponta com o cuidado artesanal do design sob medida.
+          </p>
+          <p class="text-gray-600 leading-relaxed">
+            Nossa equipe de consultores e projetistas dedica-se a entender a sua rotina, garantindo que cada armário, gaveta e painel atenda perfeitamente às necessidades da sua família, seja para apartamentos compactos, residências amplas ou ambientes corporativos.
+          </p>
+          
+          <ul class="space-y-3 pt-2">
+            <li class="flex items-center gap-3 text-gray-700">
+              <i class="fas fa-check-circle text-[#C5A059] text-lg"></i>
+              <span>Acompanhamento personalizado em todas as etapas</span>
+            </li>
+            <li class="flex items-center gap-3 text-gray-700">
+              <i class="fas fa-check-circle text-[#C5A059] text-lg"></i>
+              <span>Planejamento personalizado para melhor aproveitamento do espaço</span>
+            </li>
+            <li class="flex items-center gap-3 text-gray-700">
+              <i class="fas fa-check-circle text-[#C5A059] text-lg"></i>
+              <span>Equipe própria de montagem e rigor no prazo</span>
+            </li>
+          </ul>
+
+          <div class="pt-4">
+            <a href="https://www.instagram.com/casabrasileira.ananindeua/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[#2C221E] hover:text-[#C5A059] font-semibold transition-colors">
+              <i class="fab fa-instagram text-xl"></i>
+              <span>Siga nosso Instagram @casabrasileira.ananindeua</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- AMBIENTES / GALERIA                                                       -->
+  <!-- ========================================================================= -->
+  <section id="ambientes" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-[#C5A059] font-semibold text-sm tracking-wider uppercase">Nossos Ambientes</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-[#2C221E]">Planejados para Cada Espaço</h2>
+        <p class="text-gray-600">Explore como transformamos cada cantinho do seu lar em uma experiência de conforto e organização.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Cozinhas -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80" alt="Cozinha Planejada" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
+            <span class="text-[#C5A059] text-xs font-bold uppercase tracking-wider mb-1">Praticidade & Estilo</span>
+            <h3 class="text-2xl font-serif font-bold">Cozinhas</h3>
+            <p class="text-sm text-gray-200 mt-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">Otimização de espaço, torres quentes, ilhas e soluções de armazenamento inteligente.</p>
+          </div>
+        </div>
+
+        <!-- Dormitórios -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+          <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80" alt="Dormitório Planejado" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
+            <span class="text-[#C5A059] text-xs font-bold uppercase tracking-wider mb-1">Conforto & Aconchego</span>
+            <h3 class="text-2xl font-serif font-bold">Dormitórios & Closets</h3>
+            <p class="text-sm text-gray-200 mt-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">Quartos aconchegantes com cabeceiras, armários com iluminação LED e closets funcionais.</p>
+          </div>
+        </div>
+
+        <!-- Salas -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Sala de Estar Planejada" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
+            <span class="text-[#C5A059] text-xs font-bold uppercase tracking-wider mb-1">Convivência & Design</span>
+            <h3 class="text-2xl font-serif font-bold">Salas & Home Theater</h3>
+            <p class="text-sm text-gray-200 mt-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">Painéis imponentes, nichos integrados e ambientes modernos para receber visitas.</p>
+          </div>
+        </div>
+
+        <!-- Banheiros -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Banheiro Planejado" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
+            <span class="text-[#C5A059] text-xs font-bold uppercase tracking-wider mb-1">Sofisticação Diária</span>
+            <h3 class="text-2xl font-serif font-bold">Banheiros & Lavabos</h3>
+            <p class="text-sm text-gray-200 mt-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">Armários suspensos resistentes à umidade, espelheiras e acabamentos finos.</p>
+          </div>
+        </div>
+
+        <!-- Home Office -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+          <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=80" alt="Home Office Planejado" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
+            <span class="text-[#C5A059] text-xs font-bold uppercase tracking-wider mb-1">Foco & Produtividade</span>
+            <h3 class="text-2xl font-serif font-bold">Home Office</h3>
+            <p class="text-sm text-gray-200 mt-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">Mobiliário ergonômico, passa-fios embutidos e estantes organizadoras.</p>
+          </div>
+        </div>
+
+        <!-- Área Gourmet -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Área Gourmet Planejada" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
+            <span class="text-[#C5A059] text-xs font-bold uppercase tracking-wider mb-1">Lazer & Celebração</span>
+            <h3 class="text-2xl font-serif font-bold">Áreas Gourmet</h3>
+            <p class="text-sm text-gray-200 mt-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">Bancadas elegantes, adegas climatizadas e armários sob medida para churrasqueiras.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- DIFERENCIAIS                                                              -->
+  <!-- ========================================================================= -->
+  <section id="diferenciais" class="py-20 bg-[#F3F4F6]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-[#C5A059] font-semibold text-sm tracking-wider uppercase">Por que escolher a Casa Brasileira</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-[#2C221E]">Diferenciais que Fazem a Diferença</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow text-center">
+          <div class="w-16 h-16 bg-[#F9F6F0] text-[#C5A059] rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3 class="text-xl font-bold text-[#2C221E] mb-3">5 Anos de Garantia</h3>
+          <p class="text-gray-600 text-sm">Tranquilidade e segurança de fábrica com suporte técnico dedicado.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow text-center">
+          <div class="w-16 h-16 bg-[#F9F6F0] text-[#C5A059] rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6">
+            <i class="fas fa-cubes"></i>
+          </div>
+          <h3 class="text-xl font-bold text-[#2C221E] mb-3">Materiais Nobres</h3>
+          <p class="text-gray-600 text-sm">MDF de alta densidade resistente à umidade, ferragens alemãs e pintura impecável.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow text-center">
+          <div class="w-16 h-16 bg-[#F9F6F0] text-[#C5A059] rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6">
+            <i class="fas fa-drafting-compass"></i>
+          </div>
+          <h3 class="text-xl font-bold text-[#2C221E] mb-3">Projeto Sob Medida</h3>
+          <p class="text-gray-600 text-sm">Visualize cores, iluminação e texturas antes mesmo do início da montagem.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow text-center">
+          <div class="w-16 h-16 bg-[#F9F6F0] text-[#C5A059] rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h3 class="text-xl font-bold text-[#2C221E] mb-3">Montagem Limpa</h3>
+          <p class="text-gray-600 text-sm">Equipe treinada, pontualidade rigorosa e respeito ao seu imóvel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- SIMULADOR DE PROJETO                                                      -->
+  <!-- ========================================================================= -->
+  <section id="simulador" class="py-20 bg-[#2C221E] text-white relative overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-12 space-y-4">
+        <span class="text-[#C5A059] font-semibold text-sm tracking-widest uppercase">Simulador de Projeto</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold">Planeje seu Ambiente Conosco</h2>
+        <p class="text-gray-300">Selecione quais cômodos você deseja mobiliar e envie diretamente para a nossa equipe no WhatsApp!</p>
+      </div>
+
+      <form onsubmit="sendSimulation(event)" class="bg-white/10 backdrop-blur-md p-8 sm:p-10 rounded-2xl border border-white/20 shadow-2xl">
+        <p class="font-medium text-lg mb-4 text-[#C5A059]">1. Escolha os ambientes:</p>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+          <label class="cursor-pointer">
+            <input type="checkbox" value="Cozinha" class="hidden peer room-checkbox" checked>
+            <div class="p-4 rounded-xl border border-white/20 bg-white/5 text-center peer-checked:bg-[#C5A059] peer-checked:border-[#C5A059] transition-all hover:bg-white/10">
+              <i class="fas fa-utensils block text-2xl mb-2"></i>
+              <span class="text-sm font-semibold">Cozinha</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="checkbox" value="Dormitório" class="hidden peer room-checkbox">
+            <div class="p-4 rounded-xl border border-white/20 bg-white/5 text-center peer-checked:bg-[#C5A059] peer-checked:border-[#C5A059] transition-all hover:bg-white/10">
+              <i class="fas fa-bed block text-2xl mb-2"></i>
+              <span class="text-sm font-semibold">Dormitório</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="checkbox" value="Sala / Home" class="hidden peer room-checkbox">
+            <div class="p-4 rounded-xl border border-white/20 bg-white/5 text-center peer-checked:bg-[#C5A059] peer-checked:border-[#C5A059] transition-all hover:bg-white/10">
+              <i class="fas fa-tv block text-2xl mb-2"></i>
+              <span class="text-sm font-semibold">Sala / Home</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="checkbox" value="Banheiro" class="hidden peer room-checkbox">
+            <div class="p-4 rounded-xl border border-white/20 bg-white/5 text-center peer-checked:bg-[#C5A059] peer-checked:border-[#C5A059] transition-all hover:bg-white/10">
+              <i class="fas fa-bath block text-2xl mb-2"></i>
+              <span class="text-sm font-semibold">Banheiro</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="checkbox" value="Home Office" class="hidden peer room-checkbox">
+            <div class="p-4 rounded-xl border border-white/20 bg-white/5 text-center peer-checked:bg-[#C5A059] peer-checked:border-[#C5A059] transition-all hover:bg-white/10">
+              <i class="fas fa-laptop-house block text-2xl mb-2"></i>
+              <span class="text-sm font-semibold">Home Office</span>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="checkbox" value="Área Gourmet" class="hidden peer room-checkbox">
+            <div class="p-4 rounded-xl border border-white/20 bg-white/5 text-center peer-checked:bg-[#C5A059] peer-checked:border-[#C5A059] transition-all hover:bg-white/10">
+              <i class="fas fa-glass-cheers block text-2xl mb-2"></i>
+              <span class="text-sm font-semibold">Área Gourmet</span>
+            </div>
+          </label>
+        </div>
+
+        <p class="font-medium text-lg mb-4 text-[#C5A059]">2. Dados para contato:</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+          <input type="text" id="simName" placeholder="Seu Nome Completo" required class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-[#C5A059]">
+          <input type="tel" id="simPhone" placeholder="Seu Telefone / WhatsApp" required class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-[#C5A059]">
+        </div>
+
+        <button type="submit" class="w-full bg-[#C5A059] hover:bg-[#A37F3E] text-white font-bold py-4 rounded-xl shadow-xl transition-all duration-300 flex items-center justify-center gap-3 text-lg">
+          <i class="fab fa-whatsapp text-2xl"></i>
+          <span>Enviar Solicitação pelo WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- DEPOIMENTOS                                                               -->
+  <!-- ========================================================================= -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-[#C5A059] font-semibold text-sm tracking-wider uppercase">Satisfação Garantida</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-[#2C221E]">O que nossos clientes dizem</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-[#F9F6F0] p-8 rounded-2xl space-y-4">
+          <div class="flex text-[#C5A059] space-x-1">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-gray-700 italic text-sm">"Atendimento impecável do início ao fim! Minha cozinha ficou surreal de bonita e a entrega foi exatamente no prazo combinado."</p>
+          <div class="pt-4 border-t border-gray-200">
+            <p class="font-bold text-[#2C221E] text-sm">Mariana Rocha</p>
+            <p class="text-xs text-gray-500">Coqueiro, Ananindeua</p>
+          </div>
+        </div>
+
+        <div class="bg-[#F9F6F0] p-8 rounded-2xl space-y-4">
+          <div class="flex text-[#C5A059] space-x-1">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-gray-700 italic text-sm">"A equipe de montagem é extremamente atenciosa e caprichosa. O projeto 3D foi idêntico ao resultado final do meu apartamento!"</p>
+          <div class="pt-4 border-t border-gray-200">
+            <p class="font-bold text-[#2C221E] text-sm">Carlos & Juliana</p>
+            <p class="text-xs text-gray-500">Cidade Nova, Ananindeua</p>
+          </div>
+        </div>
+
+        <div class="bg-[#F9F6F0] p-8 rounded-2xl space-y-4">
+          <div class="flex text-[#C5A059] space-x-1">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-gray-700 italic text-sm">"Super recomendo a Casa Brasileira. Qualidade do acabamento dos armários é excelente. Valeu cada centavo investido!"</p>
+          <div class="pt-4 border-t border-gray-200">
+            <p class="font-bold text-[#2C221E] text-sm">Dr. Roberto Lima</p>
+            <p class="text-xs text-gray-500">Ananindeua, PA</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- CONTATO & LOCALIZAÇÃO                                                     -->
+  <!-- ========================================================================= -->
+  <section id="contato" class="py-20 bg-[#F3F4F6]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div class="space-y-8">
+          <div>
+            <span class="text-[#C5A059] font-semibold text-sm tracking-wider uppercase">Venha nos Visitar</span>
+            <h2 class="text-3xl sm:text-4xl font-serif font-bold text-[#2C221E] mt-2">Nosso Showroom em Ananindeua</h2>
+            <p class="text-gray-600 mt-4">Venha tomar um café conosco, conhecer nossas amostras de materiais e conversar com um de nossos projetistas especializados.</p>
+          </div>
+
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-white text-[#C5A059] rounded-xl flex items-center justify-center text-xl shadow shrink-0">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-[#2C221E]">Endereço</h4>
+                <p class="text-gray-600 text-sm">Av. Três Corações, 01, salas 08 e 09 - Coqueiro, Ananindeua - PA, 67130-850</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-white text-[#C5A059] rounded-xl flex items-center justify-center text-xl shadow shrink-0">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-[#2C221E]">Horário de Funcionamento</h4>
+                <p class="text-gray-600 text-sm">Segunda a Sexta: 08:30h às 18:30h | Sábado: 08:30h às 12:30h</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-white text-[#C5A059] rounded-xl flex items-center justify-center text-xl shadow shrink-0">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-[#2C221E]">Telefone / WhatsApp</h4>
+                <p class="text-gray-600 text-sm">(91) 8285-0000</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-4 pt-4">
+            <a href="https://www.instagram.com/casabrasileira.ananindeua/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Casa Brasileira Ananindeua" class="w-12 h-12 bg-[#2C221E] text-white rounded-xl flex items-center justify-center hover:bg-[#C5A059] transition-colors text-xl">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://api.whatsapp.com/send/?phone=559182850000&text=Ol%C3%A1%21+Gostaria+de+agendar+uma+consultoria+de+projeto.&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Casa Brasileira Ananindeua" class="w-12 h-12 bg-[#2C221E] text-white rounded-xl flex items-center justify-center hover:bg-[#C5A059] transition-colors text-xl">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-200 h-[450px]">
+          <iframe 
+            title="Mapa do Showroom Casa Brasileira Ananindeua"
+            src="https://www.google.com/maps?q=Casa+Brasileira+Ananindeua,+Av.+Tr%C3%AAs+Cora%C3%A7%C3%B5es,+01,+Ananindeua+-+PA&output=embed" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ========================================================================= -->
+  <!-- RODAPÉ COM O LOGOTIPO OFICIAL                                             -->
+  <!-- ========================================================================= -->
+  <footer class="bg-[#2C221E] text-white py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex items-center gap-3.5">
+          <img 
+            src="https://pps.whatsapp.net/v/t61.24694-24/785279711_1622144032944541_921077418259081982_n.jpg?ccb=11-4&amp;oh=01_Q5Aa5wEOlhv-97SvDoq7BHqHKdJ-CyRhxO25i9aALUHgpKv6OQ&amp;oe=6AE51B28&amp;_nc_sid=5e03e0&amp;_nc_cat=101" 
+            onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MDAiIGhlaWdodD0iNTAwIiB2aWV3Qm94PSIwIDAgNTAwIDUwMCI+PHJlY3Qgd2lkdGg9IjUwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiM0YjJmMjYiLz48cmVjdCB4PSIxMTYiIHk9IjEwMSIgd2lkdGg9IjI2OCIgaGVpZ2h0PSIyMzkiIHJ4PSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZkMzVhIiBzdHJva2Utd2lkdGg9IjEwIi8+PHRleHQgeD0iMjUwIiB5PSIyMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmQzNWEiIGZvbnQtZmFtaWx5PSJJbXBhY3QsQXJpYWwgTmFycm93LHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDciIHRleHRMZW5ndGg9IjIwNSIgbGVuZ3RoQWRqdXN0PSJzcGFjaW5nQW5kR2x5cGhzIj5DQVNBPC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZkMzVhIiBmb250LWZhbWlseT0iSW1wYWN0LEFyaWFsIE5hcnJvdyxzYW5zLXNlcmlmIiBmb250LXNpemU9IjQwIiB0ZXh0TGVuZ3RoPSIyMTgiIGxlbmd0aEFkanVzdD0ic3BhY2luZ0FuZEdseXBocyI+QlJBU0lMRUlSQTwvdGV4dD48dGV4dCB4PSIyNTAiIHk9IjQxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZDM1YSIgZm9udC1mYW1pbHk9IkltcGFjdCxBcmlhbCBOYXJyb3csc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgdGV4dExlbmd0aD0iMTc0IiBsZW5ndGhBZGp1c3Q9InNwYWNpbmdBbmRHbHlwaHMiPkFOQU5JTkRFVUE8L3RleHQ+PC9zdmc+';"
+            alt="Casa Brasileira Ananindeua" 
+            class="w-11 h-11 rounded-xl object-cover ring-1 ring-[#C5A059]/40 shadow-sm"
+          >
+          <div>
+            <span class="text-xl font-bold font-serif uppercase tracking-tight">Casa Brasileira Ananindeua</span>
+            <p class="text-xs text-gray-400 mt-0.5">© 2026 Casa Brasileira Ananindeua. Todos os direitos reservados.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+          <a href="#sobre" class="hover:text-[#C5A059] transition-colors">Sobre</a>
+          <a href="#ambientes" class="hover:text-[#C5A059] transition-colors">Ambientes</a>
+          <a href="#diferenciais" class="hover:text-[#C5A059] transition-colors">Diferenciais</a>
+          <a href="#simulador" class="hover:text-[#C5A059] transition-colors">Simulador</a>
+          <a href="#contato" class="hover:text-[#C5A059] transition-colors">Contato</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- JAVASCRIPT: MENU, SIMULADOR E MOTOR SCROLL-SCRUBBING GSAP + SCROLLTRIGGER -->
+  <!-- ========================================================================= -->
+  <script>
+    /* ----------------------------------------------------------------------- */
+    /* 1. MENU MOBILE E ROLAGEM SUAVE PARA ÂNCORAS (#sobre, #ambientes...)     */
+    /* ----------------------------------------------------------------------- */
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isHidden));
+      menuIcon.classList.toggle('fa-times', !isHidden);
+      menuIcon.classList.toggle('fa-bars', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuIcon.classList.remove('fa-times');
+        menuIcon.classList.add('fa-bars');
+      });
+    });
+
+    /* Rolagem suave em JS (evita usar CSS scroll-behavior: smooth no <html>,
+       que costuma conflitar com o cálculo de pin do GSAP ScrollTrigger) */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', (e) => {
+        const id = anchor.getAttribute('href');
+        if (!id || id === '#') return;
+        const target = document.querySelector(id);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    /* ----------------------------------------------------------------------- */
+    /* 2. SIMULADOR WHATSAPP                                                   */
+    /* ----------------------------------------------------------------------- */
+    function sendSimulation(e) {
+      e.preventDefault();
+      const name = document.getElementById('simName').value.trim();
+      const phone = document.getElementById('simPhone').value.trim();
+
+      const selectedRooms = Array.from(document.querySelectorAll('.room-checkbox:checked'))
+        .map(cb => cb.value);
+
+      if (selectedRooms.length === 0) {
+        alert('Por favor, selecione pelo menos um ambiente.');
+        return;
+      }
+
+      const message =
+        `Olá! Meu nome é *${name}* (${phone}).\n\n` +
+        `Estou interessado(a) em móveis planejados para os seguintes ambientes:\n` +
+        `*${selectedRooms.join(', ')}*\n\n` +
+        `Gostaria de agendar uma consulta para meu projeto!`;
+
+      const whatsappUrl = `https://api.whatsapp.com/send/?phone=559182850000&text=${encodeURIComponent(message)}&type=phone_number&app_absent=0`;
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    /* ----------------------------------------------------------------------- */
+    /* 3. HERO SCROLL-SCRUBBING (GSAP + SCROLLTRIGGER: MODO MP4 OU CANVAS)     */
+    /* ----------------------------------------------------------------------- */
+    (function initDroneScrollScrub() {
+      // =====================================================================
+      // CONFIGURAÇÃO PRINCIPAL — EDITE AQUI PARA AJUSTAR CAMINHO E VELOCIDADE
+      // =====================================================================
+      const DRONE_SCROLL_CONFIG = {
+        // Escolha o motor de renderização:
+        // 'mp4'    -> Usa seu arquivo .mp4 diretamente (funciona imediatamente)
+        // 'frames' -> Usa sequência de imagens em <canvas> (padrão Apple:
+        //             fluidez máxima no Safari/iOS/mobile sem engasgos ao voltar)
+        mode: 'mp4',
+
+        // [MODO MP4] Insira aqui o caminho do seu arquivo .mp4
+        videoSrc: './assets/drone-casa.mp4',
+
+        // [MODO FRAMES / CANVAS] Insira aqui a pasta e padrão dos frames
+        framesFolder: './assets/frames/', // Ex: ./assets/frames/frame_0001.webp
+        framePrefix: 'frame_',
+        frameDigits: 4,
+        frameExt: 'webp',
+        frameCount: 195, // 6,5 segundos * 30 fps = 195 imagens
+
+        // CONTROLE DE VELOCIDADE (ALTURA VIRTUAL DA ÁREA DE ROLAGEM):
+        // Define quantos pixels o usuário precisa rolar enquanto o vídeo está fixo.
+        // Quanto MAIOR o número, mais LENTA e precisa fica a animação.
+        // Sugestão: 2600 (rápido) | 3800 (equilibrado) | 5500 (cinematográfico)
+        scrollDistancePx: 3800,
+
+        // SUAVIDADE DO SCRUB:
+        // true -> preso 1:1 ao scroll sem atraso
+        // 0.5  -> amortecimento suave de 0,5s (efeito Apple)
+        scrub: 0.5
+      };
+
+      gsap.registerPlugin(ScrollTrigger);
+
+      const heroEl = document.getElementById('hero-drone');
+      const videoEl = document.getElementById('droneVideo');
+      const canvasEl = document.getElementById('droneCanvas');
+      const progressBarEl = document.getElementById('droneProgressBar');
+      const percentBadgeEl = document.getElementById('dronePercentBadge');
+      const scrollHintEl = document.getElementById('droneScrollHint');
+      const kickerTextEl = document.getElementById('droneKickerText');
+      const titleEl = document.getElementById('droneTitle');
+      const subtitleEl = document.getElementById('droneSubtitle');
+
+      if (!heroEl || !videoEl || !canvasEl) return;
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const scrollState = { progress: 0 };
+
+      // Capítulos narrativos exibidos sobre o vídeo conforme a aproximação do drone
+      const STORY_PHASES = [
+        {
+          until: 0.34,
+          kicker: '01 · Aproximação Aérea',
+          title: 'Móveis Planejados de Alto Padrão',
+          subtitle: 'Role a página para aproximar-se da residência e descobrir cada detalhe em design sob medida.'
+        },
+        {
+          until: 0.72,
+          kicker: '02 · Arquitetura & Acabamento',
+          title: 'Cada Linha Pensada Para Você',
+          subtitle: 'MDF nobre, ferragens alemãs e execução milimétrica integrada à arquitetura do imóvel.'
+        },
+        {
+          until: 1.01,
+          kicker: '03 · Casa Brasileira Ananindeua',
+          title: 'Bem-vindo ao Seu Novo Lar',
+          subtitle: 'Continue rolando para conhecer nossos ambientes, diferenciais e simular seu projeto.'
+        }
+      ];
+
+      let lastPhaseIdx = 0;
+      function updateStoryOverlay(progress) {
+        const clamped = Math.max(0, Math.min(1, progress));
+
+        // Atualiza barra e selo de progresso
+        progressBarEl.style.width = `${(clamped * 100).toFixed(2)}%`;
+        percentBadgeEl.textContent = `TOUR ${Math.round(clamped * 100)}%`;
+
+        // Oculta dica de scroll logo após iniciar a rolagem
+        scrollHintEl.classList.toggle('is-hidden', clamped > 0.03);
+
+        // Troca texto editorial conforme fase do voo com transição suave
+        const phaseIdx = STORY_PHASES.findIndex(p => clamped <= p.until);
+        if (phaseIdx !== -1 && phaseIdx !== lastPhaseIdx) {
+          lastPhaseIdx = phaseIdx;
+          const phase = STORY_PHASES[phaseIdx];
+          kickerTextEl.textContent = phase.kicker;
+          titleEl.textContent = phase.title;
+          subtitleEl.textContent = phase.subtitle;
+
+          if (!prefersReducedMotion) {
+            gsap.fromTo(
+              [kickerTextEl, titleEl, subtitleEl],
+              { opacity: 0.35, y: 8 },
+              { opacity: 1, y: 0, duration: 0.38, stagger: 0.04, ease: 'power2.out', overwrite: true }
+            );
+          }
+        }
+      }
+
+      /* ------------------------------------------------------------------- */
+      /* MODO A: VÍDEO .MP4 DIRETO COM SEEK GUARD + DESBLOQUEIO iOS/SAFARI   */
+      /* ------------------------------------------------------------------- */
+      function setupMp4Mode() {
+        videoEl.style.display = 'block';
+        canvasEl.style.display = 'none';
+        videoEl.src = DRONE_SCROLL_CONFIG.videoSrc;
+        videoEl.load();
+
+        let videoUnlocked = false;
+        let lastDesiredTime = 0;
+        let lastSeekAttemptTime = -1;
+
+        // Desbloqueia decodificação de frames no iOS/Safari no primeiro toque ou clique
+        function unlockVideoPlayback() {
+          if (videoUnlocked) return;
+          videoUnlocked = true;
+          const p = videoEl.play();
+          if (p && typeof p.then === 'function') {
+            p.then(() => {
+              videoEl.pause();
+              lastSeekAttemptTime = -1;
+              syncVideoToProgress();
+            }).catch(() => {});
+          }
+        }
+        window.addEventListener('touchstart', unlockVideoPlayback, { once: true, passive: true });
+        window.addEventListener('pointerdown', unlockVideoPlayback, { once: true, passive: true });
+
+        function syncVideoToProgress() {
+          if (videoEl.readyState < 1 || !Number.isFinite(videoEl.duration) || videoEl.duration <= 0) {
+            return;
+          }
+          // Evita encostar exatamente no último milissegundo (alguns navegadores piscam preto)
+          const safeMaxTime = Math.max(0, videoEl.duration - 0.03);
+          const targetTime = scrollState.progress * safeMaxTime;
+          lastDesiredTime = targetTime;
+
+          // Só dispara novo seek quando o decoder terminou o seek anterior
+          if (!videoEl.seeking && Math.abs(lastSeekAttemptTime - targetTime) > 0.012) {
+            lastSeekAttemptTime = targetTime;
+            videoEl.currentTime = targetTime;
+          }
+        }
+
+        // Se o scroll mudou enquanto o decoder ainda buscava um frame, busca o mais recente
+        videoEl.addEventListener('seeked', () => {
+          if (Math.abs(lastDesiredTime - lastSeekAttemptTime) > 0.012) {
+            lastSeekAttemptTime = lastDesiredTime;
+            videoEl.currentTime = lastDesiredTime;
+          }
+        });
+
+        videoEl.addEventListener('loadedmetadata', () => {
+          syncVideoToProgress();
+          ScrollTrigger.refresh();
+        });
+
+        // Loop sincronizado ao refresh da tela (60/120Hz)
+        gsap.ticker.add(syncVideoToProgress);
+      }
+
+      /* ------------------------------------------------------------------- */
+      /* MODO B: CANVAS + SEQUÊNCIA DE IMAGENS (ZERO ENGASGOS NO SAFARI)     */
+      /* ------------------------------------------------------------------- */
+      function setupFramesMode() {
+        videoEl.style.display = 'none';
+        canvasEl.style.display = 'block';
+
+        const ctx = canvasEl.getContext('2d', { alpha: false });
+        const { framesFolder, framePrefix, frameDigits, frameExt, frameCount } = DRONE_SCROLL_CONFIG;
+        const images = new Array(frameCount);
+        let currentDrawnIdx = -1;
+
+        function getFrameUrl(index) {
+          const num = String(index + 1).padStart(frameDigits, '0');
+          return `${framesFolder}${framePrefix}${num}.${frameExt}`;
+        }
+
+        // Mantém comportamento equivalente a object-fit: cover dentro do <canvas>
+        function drawCoverImage(img) {
+          const cw = canvasEl.width;
+          const ch = canvasEl.height;
+          if (!cw || !ch || !img.naturalWidth || !img.naturalHeight) return;
+
+          const imgRatio = img.naturalWidth / img.naturalHeight;
+          const canvasRatio = cw / ch;
+          let drawW, drawH, offsetX, offsetY;
+
+          if (canvasRatio > imgRatio) {
+            drawW = cw;
+            drawH = cw / imgRatio;
+            offsetX = 0;
+            offsetY = (ch - drawH) * 0.5;
+          } else {
+            drawH = ch;
+            drawW = ch * imgRatio;
+            offsetX = (cw - drawW) * 0.5;
+            offsetY = 0;
+          }
+          ctx.drawImage(img, offsetX, offsetY, drawW, drawH);
+        }
+
+        function resizeCanvas() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          const w = Math.max(1, Math.round(heroEl.clientWidth * dpr));
+          const h = Math.max(1, Math.round(heroEl.clientHeight * dpr));
+          if (canvasEl.width !== w || canvasEl.height !== h) {
+            canvasEl.width = w;
+            canvasEl.height = h;
+            currentDrawnIdx = -1; // Força redesenho no novo tamanho
+            renderFrame(Math.round(scrollState.progress * (frameCount - 1)));
+          }
+        }
+
+        function findNearestLoaded(targetIdx) {
+          if (images[targetIdx] && images[targetIdx].complete && images[targetIdx].naturalWidth > 0) {
+            return images[targetIdx];
+          }
+          for (let d = 1; d < frameCount; d++) {
+            const prev = targetIdx - d;
+            if (prev >= 0 && images[prev] && images[prev].complete && images[prev].naturalWidth > 0) {
+              return images[prev];
+            }
+            const next = targetIdx + d;
+            if (next < frameCount && images[next] && images[next].complete && images[next].naturalWidth > 0) {
+              return images[next];
+            }
+          }
+          return null;
+        }
+
+        function renderFrame(index) {
+          const clampedIdx = Math.max(0, Math.min(frameCount - 1, index));
+          if (clampedIdx === currentDrawnIdx) return;
+          const img = findNearestLoaded(clampedIdx);
+          if (img) {
+            drawCoverImage(img);
+            currentDrawnIdx = clampedIdx;
+          }
+        }
+
+        // Pré-carrega o primeiro frame imediatamente e os demais em sequência
+        for (let i = 0; i < frameCount; i++) {
+          const img = new Image();
+          img.decoding = 'async';
+          if (i === 0) {
+            img.onload = () => renderFrame(0);
+          }
+          img.src = getFrameUrl(i);
+          images[i] = img;
+        }
+
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        gsap.ticker.add(() => {
+          const targetIdx = Math.round(scrollState.progress * (frameCount - 1));
+          renderFrame(targetIdx);
+        });
+      }
+
+      // Inicializa o motor escolhido
+      if (DRONE_SCROLL_CONFIG.mode === 'frames') {
+        setupFramesMode();
+      } else {
+        setupMp4Mode();
+      }
+
+      // Cria a animação GSAP presa ao ScrollTrigger (pin + scrub)
+      gsap.to(scrollState, {
+        progress: 1,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '#hero-drone',
+          start: 'top top',
+          // Altura da área de rolagem que controla a velocidade do vídeo:
+          end: () => `+=${DRONE_SCROLL_CONFIG.scrollDistancePx}`,
+          pin: true,         // Mantém o vídeo fixo (pinned) em 100vw x 100vh
+          pinSpacing: true,  // Empurra #sobre e o resto do site para aparecer só no fim
+          scrub: prefersReducedMotion ? true : DRONE_SCROLL_CONFIG.scrub,
+          anticipatePin: 1,  // Evita salto visual ao fixar no topo
+          invalidateOnRefresh: true
+        },
+        onUpdate: () => {
+          updateStoryOverlay(scrollState.progress);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
